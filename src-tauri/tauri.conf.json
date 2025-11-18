@@ -1,0 +1,52 @@
+{
+  "productName": "Daily Reminder",
+  "version": "0.1.0",
+  "identifier": "com.example.dailyreminder",
+  "build": {
+    "beforeDevCommand": "vite",
+    "beforeBuildCommand": "vite build",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Daily Reminder",
+        "label": "main",
+        "width": 960,
+        "height": 600,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "capabilities": [
+        {
+          "identifier": "main",
+          "windows": ["main"],
+          "permissions": [
+            "core:event:default",
+            "core:window:default",
+            "core:app:default",
+            "core:tray:default",
+            "autostart:allow-enable",
+            "autostart:allow-disable",
+            "autostart:allow-is-enabled",
+            "process:default",
+            "notification:default",
+            "log:default"
+          ]
+        }
+      ]
+    }
+  }
+  ,
+  "bundle": {
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}
